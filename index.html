@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Zabi Views Grow — a micro-task and social promotion task platform concept for Pakistan.">
+<title>Zabi Views Grow</title>
+<style>
+:root{--navy:#172554;--blue:#3858e9;--purple:#7548d8;--ink:#18213b;--muted:#69748d;--bg:#f4f6fc;--line:#e7eaf3;--green:#13845e;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial}
+header{background:linear-gradient(115deg,#182c70,#6141b9);color:#fff;padding:15px max(18px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:850;letter-spacing:.3px}.brand span{color:#9af0c9}.subbrand{font-size:11px;opacity:.8}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{color:#fff;text-decoration:none;padding:8px 10px;border-radius:9px;font-size:13px}nav a:hover{background:#ffffff20}
+main{max-width:1120px;margin:24px auto;padding:0 17px}.hero{padding:27px;border-radius:22px;background:linear-gradient(115deg,#fff,#f0edff);border:1px solid #e5e1ff;display:grid;grid-template-columns:1.35fr .8fr;gap:22px;align-items:center}
+.pill{display:inline-block;background:#e8eaff;color:#3448b8;border-radius:99px;padding:5px 10px;font-size:11px;font-weight:800;letter-spacing:.5px}
+h1{font-size:clamp(29px,4vw,43px);line-height:1.1;margin:10px 0}h2{font-size:19px;margin:0}h3{font-size:15px;margin:0 0 5px}.muted{color:var(--muted)}.hero p{max-width:620px;color:var(--muted)}
+.hero-art{min-height:170px;border-radius:18px;background:linear-gradient(145deg,#3858e9,#8b51d5);color:white;padding:24px;display:flex;flex-direction:column;justify-content:center}.hero-art b{font-size:25px;line-height:1.2}.hero-art small{opacity:.85}
+.btn{border:0;background:var(--blue);color:#fff;border-radius:10px;padding:10px 14px;font-weight:750;cursor:pointer}.btn:hover{filter:brightness(.95)}.btn.alt{background:#edf0ff;color:#3448b8}.btn.dark{background:var(--navy)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:17px 0}.stat,.panel,.task{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px}.stat small{color:var(--muted)}.stat strong{display:block;font-size:23px;margin-top:4px}
+.columns{display:grid;grid-template-columns:1.35fr .85fr;gap:15px}.section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 13px}.tab{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:9px;padding:8px 11px;cursor:pointer;font-weight:700}.tab.active{background:#e9edff;border-color:#cbd3ff;color:#3148c5}
+.tasklist{display:grid;gap:10px}.task{display:flex;align-items:center;justify-content:space-between;gap:12px}.task p{font-size:12px;color:var(--muted);margin:0}.reward{font-weight:850;color:var(--green);white-space:nowrap}.task-actions{text-align:right;display:grid;gap:5px}
+label{display:block;font-size:12px;font-weight:750;margin:9px 0 4px}input,select,textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:75px;resize:vertical}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.panel{margin-bottom:13px}.panel p{margin:7px 0}.line{height:1px;background:var(--line);margin:13px 0}
+.notice{border:1px solid #f0dfb1;background:#fff8e7;color:#72571b;border-radius:12px;padding:12px 14px;font-size:12px;margin-top:15px}
+.good{color:var(--green);font-weight:750}.danger{color:#a33d3d}.small{font-size:12px}.hidden{display:none!important}
+footer{max-width:1120px;margin:20px auto;padding:15px 18px;color:var(--muted);font-size:12px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#18213b;color:white;padding:11px 15px;border-radius:10px;display:none;z-index:9;max-width:90%;text-align:center}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column}.hero,.columns{grid-template-columns:1fr}.hero-art{min-height:125px}.stats{grid-template-columns:1fr}.task{align-items:flex-start;flex-direction:column}.task-actions{width:100%;display:flex;align-items:center;justify-content:space-between}.formgrid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div><div class="brand">ZABI <span>VIEWS GROW</span></div><div class="subbrand">A simple platform for genuine online tasks</div></div>
+ <nav><a href="#tasks">Find tasks</a><a href="#wallet">Wallet</a><a href="#advertise">Advertise</a><a href="#invite">Invite</a></nav>
+</header>
+<main>
+<section class="hero">
+ <div><span class="pill">PAKISTAN • TASK & PROMOTION COMMUNITY</span><h1>Small online tasks.<br>Clear rewards.</h1><p>Complete genuine micro-tasks and approved social media promotion tasks. Earn only when a real advertiser funds and approves the work.</p><button class="btn" onclick="document.querySelector('#tasks').scrollIntoView({behavior:'smooth'})">Explore tasks</button></div>
+ <div class="hero-art"><small>WELCOME TO ZABI VIEWS GROW</small><b>Learn. Create.<br>Complete. Earn.</b><small>Transparent task rules • No joining fee</small></div>
+</section>
+<section class="stats">
+ <div class="stat"><small>Demo wallet balance</small><strong id="balance">Rs 0</strong></div>
+ <div class="stat"><small>Demo tasks completed</small><strong id="done">0</strong></div>
+ <div class="stat"><small>My invite code</small><strong style="font-size:18px">ZABI-GROW</strong></div>
+</section>
+<div class="columns">
+<section id="tasks">
+ <div class="section-title"><h2>Tasks you can explore</h2><span class="muted small">Preview examples</span></div>
+ <div class="tabs">
+  <button class="tab active" data-filter="all" onclick="filterTasks('all',this)">All tasks</button>
+  <button class="tab" data-filter="micro" onclick="filterTasks('micro',this)">Easy micro tasks</button>
+  <button class="tab" data-filter="social" onclick="filterTasks('social',this)">Social promotion</button>
+ </div>
+ <div class="tasklist" id="tasklist">
+  <article class="task" data-kind="micro"><div><h3>Complete a short survey</h3><p>Give honest feedback to a participating business • 3–5 min</p></div><div class="task-actions"><span class="reward">Rs 20</span><button class="btn" onclick="complete(this,20)">Try demo</button></div></article>
+  <article class="task" data-kind="micro"><div><h3>Test a website</h3><p>Check whether pages are easy to use and report issues • 5 min</p></div><div class="task-actions"><span class="reward">Rs 35</span><button class="btn" onclick="complete(this,35)">Try demo</button></div></article>
+  <article class="task" data-kind="micro"><div><h3>Review a sample app</h3><p>Share private, constructive feedback with the app owner • 4 min</p></div><div class="task-actions"><span class="reward">Rs 25</span><button class="btn" onclick="complete(this,25)">Try demo</button></div></article>
+  <article class="task" data-kind="social"><div><h3>Create an original product clip</h3><p>Make a short original video for a participating advertiser • brief required</p></div><div class="task-actions"><span class="reward">Rs 100</span><button class="btn" onclick="complete(this,100)">Try demo</button></div></article>
+  <article class="task" data-kind="social"><div><h3>Share an approved campaign</h3><p>Publish the advertiser's approved post with clear disclosure • subject to review</p></div><div class="task-actions"><span class="reward">Rs 30</span><button class="btn" onclick="complete(this,30)">Try demo</button></div></article>
+ </div>
+ <p class="muted small">Social tasks must follow each platform's rules. No fake likes, fake followers, bot views, spam, or engagement manipulation.</p>
+</section>
+<aside>
+ <section class="panel" id="wallet">
+  <div class="section-title"><h2>My wallet</h2><span class="pill">DEMO</span></div>
+  <p class="muted small">Available demo balance</p><h2 id="walletBalance">Rs 0</h2>
+  <label for="jazz">JazzCash number</label><input id="jazz" inputmode="numeric" placeholder="03XXXXXXXXX">
+  <label for="withdrawAmount">Withdrawal amount (Rs)</label><input id="withdrawAmount" type="number" min="100" placeholder="Minimum Rs 100">
+  <button class="btn" style="width:100%" onclick="requestPayout()">Request demo payout</button>
+  <p class="muted small">Real JazzCash payout is not connected.</p>
+ </section>
+ <section class="panel" id="invite">
+  <h2>Invite friends</h2><p class="muted small">Invite people to try the platform. A referral reward, if offered after launch, must be funded by genuine business revenue and tied to eligible activity—not recruitment fees.</p>
+  <input id="inviteCode" value="ZABI-GROW" readonly><button class="btn alt" style="width:100%" onclick="copyInvite()">Copy invite code</button>
+ </section>
+</aside>
+</div>
+<section class="panel" id="advertise">
+ <div class="section-title"><h2>For businesses — submit a campaign enquiry</h2><span class="pill">ADVERTISER DEMO</span></div>
+ <p class="muted small">Advertisers can propose a genuine survey, website test, original content brief, or compliant promotion. This form only prepares a local demo message; it does not send or publish a campaign.</p>
+ <div class="formgrid"><div><label>Business / brand name</label><input id="biz" placeholder="Your business name"></div><div><label>Contact email</label><input id="email" type="email" placeholder="you@example.com"></div></div>
+ <label>Campaign type</label><select id="campaign"><option>Micro-task / survey</option><option>Website or app testing</option><option>Original social media content</option><option>Compliant social promotion</option></select>
+ <label>Campaign details</label><textarea id="details" placeholder="Describe the work, eligibility, evidence required and proposed total budget."></textarea>
+ <button class="btn" onclick="campaignEnquiry()">Prepare enquiry</button>
+</section>
+<div class="notice"><strong>Important launch status:</strong> This is a free front-end starter/demo, not a live earning service. Demo rewards are fictional, stored only in this browser session, and cannot be withdrawn. No user accounts, server database, task verification, advertiser billing, admin moderation, or JazzCash transfer is connected. Do not collect CNIC, passwords, or payment details on this demo. Do not charge users a registration fee.</div>
+</main>
+<footer>© 2026 Zabi Views Grow • Contact and legal pages must be added before public launch. Earnings depend on funded advertiser campaigns; no income is guaranteed.</footer>
+<div class="toast" id="toast"></div>
+<script>
+let balance=0,completed=0;
+const fmt=n=>'Rs '+n.toLocaleString('en-PK');
+function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window._toastTimer);window._toastTimer=setTimeout(()=>t.style.display='none',3000)}
+function complete(btn,amount){if(btn.disabled)return;balance+=amount;completed++;document.getElementById('balance').textContent=fmt(balance);document.getElementById('walletBalance').textContent=fmt(balance);document.getElementById('done').textContent=completed;btn.disabled=true;btn.textContent='Demo done';toast('Demo only: no real money was earned or credited.')}
+function filterTasks(kind,button){document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));button.classList.add('active');document.querySelectorAll('.task').forEach(t=>t.classList.toggle('hidden',kind!=='all'&&t.dataset.kind!==kind))}
+function requestPayout(){const n=document.getElementById('jazz').value.trim(),a=Number(document.getElementById('withdrawAmount').value);if(!/^03\\d{9}$/.test(n)){toast('Enter a valid 11-digit JazzCash number for this demo.');return}if(!Number.isFinite(a)||a<100){toast('Minimum demo request is Rs 100.');return}if(a>balance){toast('Insufficient demo balance.');return}toast('Demo only: JazzCash payout integration is not connected.')}
+function copyInvite(){const el=document.getElementById('inviteCode');el.select();try{document.execCommand('copy');toast('Invite code copied.')}catch(e){toast('Invite code: ZABI-GROW')}}
+function campaignEnquiry(){const b=document.getElementById('biz').value.trim(),e=document.getElementById('email').value.trim(),d=document.getElementById('details').value.trim();if(!b||!e||!d){toast('Please fill in business, email and campaign details.');return}const msg=`Campaign enquiry (draft)\\nBusiness: ${b}\\nEmail: ${e}\\nType: ${document.getElementById('campaign').value}\\nDetails: ${d}`;const blob=new Blob([msg],{type:'text/plain'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='zabi-campaign-enquiry.txt';a.click();URL.revokeObjectURL(a.href);toast('Enquiry draft downloaded. It has not been sent.')}
+</script>
+</body></html>
